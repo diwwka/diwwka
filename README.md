@@ -4,19 +4,19 @@
 
 <img src="./divider.svg" width="100%" />
 
+### `~/stats`
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=diwwka&hide_border=true&background=050505&ring=ffffff&fire=ffffff&currStreakNum=FFFFFF&currStreakLabel=9a9a9a&sideNums=FFFFFF&sideLabels=9A9A9A&dates=555555&stroke=1A1A1A" width="80%" />
+</p>
+
+<img src="./divider.svg" width="100%" />
+
 ### `~/stack`
 
 <p align="center">
   <img src="https://img.shields.io/badge/JavaScript-0a0a0a?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Python-0a0a0a?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-</p>
-
-<img src="./divider.svg" width="100%" />
-
-### `~/stats`
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=diwwka&hide_border=true&background=050505&ring=ffffff&fire=ffffff&currStreakNum=FFFFFF&currStreakLabel=9a9a9a&sideNums=FFFFFF&sideLabels=9A9A9A&dates=555555&stroke=1A1A1A" width="80%" />
 </p>
 
 <img src="./divider.svg" width="100%" />
