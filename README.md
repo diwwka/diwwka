@@ -42,8 +42,6 @@ const diwwka = {
 ### `~/contact`
 
 <p align="center">
-  <a href="https://t.me/diwwka"><img src="https://img.shields.io/badge/Telegram-0a0a0a?style=for-the-badge&logo=telegram&logoColor=9a9a9a" /></a>
-  <a href="https://instagram.com/diwwka"><img src="https://img.shields.io/badge/Instagram-0a0a0a?style=for-the-badge&logo=instagram&logoColor=ffffff" /></a>
   <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-0a0a0a?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
