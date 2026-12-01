@@ -4,15 +4,11 @@
 
 <img src="./divider.svg" width="100%" />
 
-### `~/stats`
-
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=diwwka&hide_border=true&background=050505&ring=ffffff&fire=ffffff&currStreakNum=FFFFFF&currStreakLabel=9a9a9a&sideNums=FFFFFF&sideLabels=9A9A9A&dates=555555&stroke=1A1A1A" width="80%" />
+  <img src="https://streak-stats.demolab.com?user=diwwka&hide_border=true&background=050505&ring=ffffff&fire=ffffff&currStreakNum=FFFFFF&currStreakLabel=9a9a9a&sideNums=FFFFFF&sideLabels=9A9A9A&dates=555555&stroke=1A1A1A&card_width=1200&card_height=220" width="100%" />
 </p>
 
 <img src="./divider.svg" width="100%" />
-
-### `~/stack`
 
 <p align="center">
   <img src="https://img.shields.io/badge/JavaScript-0a0a0a?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
@@ -20,8 +16,6 @@
 </p>
 
 <img src="./divider.svg" width="100%" />
-
-### `~/contact`
 
 <p align="center">
   <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-0a0a0a?style=for-the-badge&logo=gmail&logoColor=white" /></a>
