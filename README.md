@@ -23,5 +23,5 @@
 <img src="./assets/divider.svg" width="100%" />
 
 <p align="center">
-  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-0a0a0a?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="zaponka103@gmail.com"><img src="https://img.shields.io/badge/Email-0a0a0a?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
