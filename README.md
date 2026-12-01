@@ -4,20 +4,6 @@
 
 <img src="./divider.svg" width="100%" />
 
-### `~/whoami`
-
-```js
-const diwwka = {
-  vibe:      "dark mode only",
-  coding:    ["JavaScript", "Python"],
-  focus:     "making things that look as good as they work",
-  workHours: "when the lights go out",
-  motto:     "stay weird. ship code.",
-};
-```
-
-<img src="./divider.svg" width="100%" />
-
 ### `~/stack`
 
 <p align="center">
@@ -39,8 +25,4 @@ const diwwka = {
 
 <p align="center">
   <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-0a0a0a?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:141414,100:050505&height=110&section=footer&text=see%20you%20in%20the%20dark&fontSize=18&fontColor=555555&fontAlignY=70" width="100%" />
 </p>
