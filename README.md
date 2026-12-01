@@ -33,10 +33,6 @@ const diwwka = {
   <img src="https://streak-stats.demolab.com?user=diwwka&hide_border=true&background=050505&ring=ffffff&fire=ffffff&currStreakNum=FFFFFF&currStreakLabel=9a9a9a&sideNums=FFFFFF&sideLabels=9A9A9A&dates=555555&stroke=1A1A1A" width="80%" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=diwwka&bg_color=050505&color=d0d0d0&line=ffffff&point=9a9a9a&area=true&area_color=ffffff&hide_border=true&custom_title=%3E%20activity.log" width="100%" />
-</p>
-
 <img src="./divider.svg" width="100%" />
 
 ### `~/contact`
