@@ -17,7 +17,7 @@
 <img src="./divider.svg" width="100%" />
 
 <p align="center">
-  <img src="./stack.svg" width="100%" alt="JavaScript · Python" />
+  <img src="./stack-gothic.svg" width="100%" alt="JavaScript · Python" />
 </p>
 
 <img src="./divider.svg" width="100%" />
