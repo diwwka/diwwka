@@ -17,8 +17,7 @@
 <img src="./divider.svg" width="100%" />
 
 <p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-0a0a0a?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-0a0a0a?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="./stack.svg" width="100%" alt="JavaScript · Python" />
 </p>
 
 <img src="./divider.svg" width="100%" />

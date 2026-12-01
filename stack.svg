@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150">
+<defs><style>
+text{font-family:'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;font-size:44px;font-weight:700}
+.bw{fill:#f2f2f2}
+.g1,.g2{fill:#fff;opacity:0;animation:g1 6s infinite steps(1)}
+.g2{animation-name:g2}
+@keyframes g1{0%,82%,100%{opacity:0;transform:translate(0,0)}84%{opacity:.45;transform:translate(-8px,2px)}87%{opacity:.4;transform:translate(6px,-2px)}90%{opacity:0}}
+@keyframes g2{0%,82%,100%{opacity:0;transform:translate(0,0)}84%{opacity:.3;transform:translate(8px,-1px)}87%{opacity:.3;transform:translate(-6px,2px)}90%{opacity:0}}
+.txt{animation:fl 6s infinite}
+@keyframes fl{0%,100%{opacity:1}83%{opacity:1}84%{opacity:.6}85%{opacity:1}88%{opacity:.8}89%{opacity:1}}
+.type{animation:ty 6s steps(19) infinite}
+@keyframes ty{0%,5%{width:0}45%,95%{width:553px}100%{width:0}}
+.cm{animation:cm 6s steps(19) infinite}
+@keyframes cm{0%,5%{transform:translateX(0)}45%,95%{transform:translateX(513px)}100%{transform:translateX(0)}}
+.cur{animation:bl 1s step-end infinite}
+@keyframes bl{50%{opacity:0}}
+.scan{animation:mv 5s linear infinite}
+@keyframes mv{from{transform:translateY(-60px)}to{transform:translateY(170px)}}
+.bar{animation:bar 6s infinite steps(1)}
+@keyframes bar{0%,83%,92%,100%{opacity:0}84%{opacity:.9;transform:translateY(55px)}87%{opacity:.7;transform:translateY(95px)}90%{opacity:.8;transform:translateY(35px)}}
+</style>
+<clipPath id="tc"><rect class="type" x="323" y="0" width="553" height="150"/></clipPath>
+<clipPath id="r"><rect width="1200" height="150" rx="16"/></clipPath>
+<pattern id="lines" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity=".3"/></pattern>
+<linearGradient id="sc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<radialGradient id="vig" cx="50%" cy="50%" r="70%"><stop offset="50%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity=".8"/></radialGradient>
+</defs>
+<g clip-path="url(#r)">
+<rect width="1200" height="150" fill="#050505"/>
+<g class="txt" clip-path="url(#tc)"><text class="g1" x="343" y="92" textLength="513" lengthAdjust="spacingAndGlyphs">JavaScript <tspan fill='#555'>|</tspan> Python</text><text class="g2" x="343" y="92" textLength="513" lengthAdjust="spacingAndGlyphs">JavaScript <tspan fill='#555'>|</tspan> Python</text><text class="bw" x="343" y="92" textLength="513" lengthAdjust="spacingAndGlyphs">JavaScript <tspan fill='#555'>|</tspan> Python</text></g>
+<g class="cm"><rect class="cur" x="347" y="58" width="20" height="40" fill="#fff"/></g>
+<rect class="bar" width="1200" height="2" fill="#fff"/>
+<rect width="1200" height="150" fill="url(#lines)"/>
+<rect class="scan" width="1200" height="60" fill="url(#sc)"/>
+<rect width="1200" height="150" fill="url(#vig)"/>
+</g>
+<rect x=".5" y=".5" width="1199" height="149" rx="16" fill="none" stroke="#fff" stroke-opacity=".08"/>
+</svg>
